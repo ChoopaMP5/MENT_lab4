@@ -1,0 +1,9 @@
+Файл: nginx.conf (ЛР1), рядок proxy_pass
+
+Внесення помилки:
+було:   proxy_pass http://app:8000;
+стало:  proxy_pass http://app:8080;
+
+Відновлення:
+було:   proxy_pass http://app:8080;
+стало:  proxy_pass http://app:8000;

@@ -1,0 +1,77 @@
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 1 (SIGHUP) received from 45, reconfiguring
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: reconfiguring
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: using the "epoll" event method
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker processes
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 51
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 52
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 53
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 54
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 55
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 56
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 57
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 58
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 59
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 60
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 61
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: start worker process 62
+proxy  | 2026/11/25 17:29:13 [notice] 21#21: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 24#24: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 22#22: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 23#23: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 26#26: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 25#25: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 27#27: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 28#28: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 29#29: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 30#30: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 31#31: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 26#26: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 24#24: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 31#31: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 27#27: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 29#29: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 25#25: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 28#28: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 22#22: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 30#30: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 23#23: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 21#21: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 24#24: exit
+proxy  | 2026/11/25 17:29:13 [notice] 26#26: exit
+proxy  | 2026/11/25 17:29:13 [notice] 31#31: exit
+proxy  | 2026/11/25 17:29:13 [notice] 27#27: exit
+proxy  | 2026/11/25 17:29:13 [notice] 29#29: exit
+proxy  | 2026/11/25 17:29:13 [notice] 28#28: exit
+proxy  | 2026/11/25 17:29:13 [notice] 25#25: exit
+proxy  | 2026/11/25 17:29:13 [notice] 30#30: exit
+proxy  | 2026/11/25 17:29:13 [notice] 22#22: exit
+proxy  | 2026/11/25 17:29:13 [notice] 23#23: exit
+proxy  | 2026/11/25 17:29:13 [notice] 21#21: exit
+proxy  | 2026/11/25 17:29:13 [notice] 32#32: gracefully shutting down
+proxy  | 2026/11/25 17:29:13 [notice] 32#32: exiting
+proxy  | 2026/11/25 17:29:13 [notice] 32#32: exit
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 22 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 21 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 23 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 24 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 25 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 27 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 28 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 29 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 31 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 29 (SIGIO) received
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 17 (SIGCHLD) received from 28
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 17 (SIGCHLD) received from 26
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 26 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 29 (SIGIO) received
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 17 (SIGCHLD) received from 32
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 32 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 29 (SIGIO) received
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 17 (SIGCHLD) received from 30
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: worker process 30 exited with code 0
+proxy  | 2026/11/25 17:29:13 [notice] 1#1: signal 29 (SIGIO) received
+proxy  | 2026/11/25 17:29:42 [error] 51#51: *7 connect() failed (111: Connection refused) while connecting to upstream, client: 172.28.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.28.0.3:8080/", host: "localhost:8080"
+proxy  | 172.28.0.1 - - [25/Nov/2026:17:29:42 +0000] "GET / HTTP/1.1" 502 157 "-" "curl/7.81.0" "-"
+proxy  | 2026/11/25 17:30:21 [error] 52#52: *9 connect() failed (111: Connection refused) while connecting to upstream, client: 172.28.0.1, server: , request: "GET / HTTP/1.1", upstream: "http://172.28.0.3:8080/", host: "127.0.0.1:8080"
+proxy  | 172.28.0.1 - - [25/Nov/2026:17:30:21 +0000] "GET / HTTP/1.1" 502 157 "-" "curl/7.81.0" "-"
